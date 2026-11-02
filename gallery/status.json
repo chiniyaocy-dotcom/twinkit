@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-26T06:19:34.278Z",
+  "updated": "2026-11-02T07:42:50.679Z",
   "summary": {
     "real_packs": 1,
     "real_packs_online": 1,
@@ -17,14 +17,14 @@
       "reachable": true,
       "mcp": true,
       "version": "0.1.0",
-      "active_days_28d": 4
+      "active_days_28d": 3
     },
     "zhou-yu-demo": {
       "handle": "zhou-yu-demo",
       "reachable": true,
       "mcp": true,
       "version": "0.1.0",
-      "active_days_28d": 1
+      "active_days_28d": 0
     }
   }
 }
